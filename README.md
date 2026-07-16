@@ -24,7 +24,7 @@ Sleep stage classification is traditionally done via manual polysomnography (PSG
 
 ## Dataset
 
-[Dreem Automated Sleep Staging Dataset](https://www.kaggle.com/competitions/dreem-sleep-staging)
+[Dreem Automated Sleep Staging Dataset](https://www.kaggle.com/competitions/dreem-automated-sleep-staging)
 
 - 7 participants, ~6,175 labeled epochs
 - 5 EEG channels @ 250 Hz + 3 accelerometer axes @ 50 Hz
